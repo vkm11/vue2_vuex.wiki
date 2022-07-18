@@ -1,2 +1,2 @@
 Welcome to the vue2_vuex wiki!
-https://vuex.vuejs.org/vuex.png
+![vuex lifecycle diagram](https://vuex.vuejs.org/vuex.png)
